@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>فحم ولحم</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+margin:0;
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1558030006-450675393462")
+center/cover fixed;
+
+color:white;
+text-align:center;
+}
+
+
+.container{
+padding:25px 18px;
+max-width:500px;
+margin:auto;
+}
+
+
+.logo{
+width:230px;
+margin-top:20px;
+border-radius:50%;
+}
+
+
+h1{
+font-size:42px;
+color:#ffd400;
+margin:20px 0 5px;
+}
+
+
+.subtitle{
+font-size:22px;
+color:white;
+}
+
+
+.line{
+color:#ff9d00;
+font-size:35px;
+margin:15px;
+}
+
+
+
+.button{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+margin:18px 0;
+padding:15px 25px;
+
+border-radius:20px;
+
+background:#111;
+
+font-size:23px;
+
+text-decoration:none;
+color:white;
+
+border:2px solid #ffb300;
+
+transition:.3s;
+
+}
+
+
+.button:hover{
+transform:scale(1.03);
+}
+
+
+
+.icon{
+font-size:45px;
+}
+
+
+
+.google{
+border-color:#ffd400;
+}
+
+
+.instagram{
+border-color:#e1306c;
+}
+
+
+.phone{
+border-color:#00c853;
+}
+
+
+.menu{
+border-color:#ff7b00;
+}
+
+
+
+.map{
+border-color:#ffd400;
+}
+
+
+
+.small{
+font-size:16px;
+color:#ddd;
+}
+
+
+
+footer{
+margin-top:40px;
+color:#ffc400;
+font-size:20px;
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<img class="logo"
+src="ضع رابط الشعار هنا">
+
+
+<h1>
+فحم ولحم
+</h1>
+
+
+<div class="subtitle">
+🔥 طعم الأصالة ... بطعم الشواية
+</div>
+
+
+<div class="line">
+🍴
+</div>
+
+
+
+<a class="button google"
+href="https://share.google/r5HSrRCvi5StsMcOG">
+
+<span class="icon">G</span>
+
+<div>
+قيمنا على Google
+<br>
+<span class="small">
+شاركنا رأيك ⭐
+</span>
+</div>
+
+➜
+
+</a>
+
+
+
+
+<a class="button instagram"
+href="https://www.instagram.com/fahem_w_lahem">
+
+<span class="icon">📸</span>
+
+<div>
+تابعنا على Instagram
+<br>
+<span class="small">
+صور وعروض وأخبار
+</span>
+</div>
+
+➜
+
+</a>
+
+
+
+
+<a class="button phone"
+href="tel:053500600">
+
+<span class="icon">📞</span>
+
+<div>
+اتصل بنا
+<br>
+
+<span class="small">
+053500600
+</span>
+
+</div>
+
+➜
+
+</a>
+
+
+
+
+<a class="button menu"
+href="#">
+
+<span class="icon">📋</span>
+
+<div>
+تصفح المنيو
+<br>
+
+<span class="small">
+شاورما، وجبات، ساندويشات وأكثر
+</span>
+
+</div>
+
+➜
+
+</a>
+
+
+
+
+<a class="button map"
+href="#">
+
+<span class="icon">📍</span>
+
+<div>
+موقعنا على الخريطة
+<br>
+
+<span class="small">
+تفضل بزيارتنا
+</span>
+
+</div>
+
+➜
+
+</a>
+
+
+
+
+<footer>
+
+🔥
+<br>
+
+فحم ولحم
+
+<br>
+
+© جميع الحقوق محفوظة
+
+</footer>
+
+
+</div>
+
+
+</body>
+</html>
